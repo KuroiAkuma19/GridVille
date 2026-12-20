@@ -1,50 +1,81 @@
-# 🏙️ GridVille
+# GridVille
 
-> A lightweight, low-poly isometric city builder built for the modern web.
+A chill, lightweight **low-poly isometric 3D city builder** playable directly in your browser. Lay down roads, hook up the power grid, zone residential and commercial districts, and watch your little metropolis come to life—powered by **Three.js** and **Vite**.
 
-GridVille is a beautifully optimized, browser-based city simulation game. Step into the shoes of the Mayor to zone residential and commercial districts, build power plants, pave roads, and watch your tiny metropolis grow into a sprawling city—all rendered in buttery smooth 3D directly in your browser.
+<p>
+  <a href="https://KuroiAkuma19.github.io/GridVille/">
+    <img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="Live Demo" />
+  </a>
+  <img src="https://img.shields.io/badge/Three.js-0.155-000000?style=flat-square&logo=three.js&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Vite-4-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 4" />
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
+</p>
 
-## ✨ Features
+**Play Live:** [kuroiakuma19.github.io/GridVille](https://KuroiAkuma19.github.io/GridVille/)
 
-- **Isometric 3D Engine**: Built with Three.js for a clean, low-poly aesthetic and fluid camera controls.
-- **Dynamic Simulation**: Your city lives and breathes. Power lines connect your grid, citizens move in, and commercial zones thrive based on proximity and power.
-- **Progression System**: Complete Mayor Tasks to earn XP, level up, and unlock new building types.
-- **Save Anywhere**: Instantly export your city as a `.json` save code and import it anywhere to pick up right where you left off—no accounts required!
-- **Highly Optimized**: Intelligent asset management, shared material instancing, and optimized raycasting ensure the game runs smoothly even on lower-end hardware.
+---
 
-## 🚀 Getting Started (Local Development)
+## Features
 
-To run the game locally on your machine, you'll need [Node.js](https://nodejs.org/) installed.
+- **Isometric 3D Engine:** Clean low-poly visuals and fluid camera controls rendered with Three.js.
+- **Dynamic City Simulation:** Power plants feed your grid, citizens move into residential zones, and commercial zones grow based on proximity and power.
+- **Mayor Progression System:** Complete Mayor Tasks to earn XP, level up, and unlock new building types.
+- **Portable Save System:** Export your city as a `.json` save file and re-import it anywhere—no account required.
+- **Performance Optimized:** Shared material instancing and efficient raycasting keep gameplay smooth even on lower-end hardware.
 
-1. Clone this repository
-2. Open your terminal and navigate to the project folder
-3. Run the following commands:
+---
+
+## Tech Stack
+
+- **[Three.js](https://threejs.org/)** (`^0.155.0`) — 3D WebGL rendering engine
+- **[Vite](https://vite.dev/)** (`^4.4.5`) — Build tool and dev server
+- **Vanilla HTML / CSS / JavaScript** — Zero heavy UI frameworks
+- **GitHub Pages** (`gh-pages`) — Static hosting
+
+---
+
+## Getting Started
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) v18+
+- npm
+
+### Run Locally
 
 ```bash
-# Install dependencies
-npm install
+git clone https://github.com/KuroiAkuma19/GridVille.git
+cd GridVille
 
-# Start the local development server
+npm install
 npm run dev
 ```
 
-4. Open your browser to `http://localhost:3000` (or the port specified in your terminal).
+Open `http://127.0.0.1:3000` (or the URL printed in your terminal).
 
-## 🌐 Deployment (GitHub Pages)
+### Available Scripts
 
-GridVille is a fully static client-side application (built with Vite), making it incredibly easy to host for free on GitHub Pages!
-
-1. Push your code to a GitHub repository.
-2. In your repository settings, navigate to **Pages**.
-3. Under **Build and deployment**, set the source to **GitHub Actions**.
-4. GitHub will automatically detect that it's a Vite project and guide you through a quick deployment action. 
-5. Your city-builder will be live for the world to play!
-
-## 🛠️ Built With
-
-- **[Three.js](https://threejs.org/)** - 3D Rendering Engine
-- **[Vite](https://vitejs.dev/)** - Frontend Build Tool
-- **HTML/CSS/JS** - Zero heavy frontend frameworks, pure vanilla magic
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | Start the Vite dev server on `127.0.0.1:3000` |
+| `npm run build` | Build the production bundle into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run deploy` | Build (`predeploy`) and deploy `dist/` to GitHub Pages |
 
 ---
-*Based on the original SimCity Three.js concepts.*
+
+## Deployment (GitHub Pages)
+
+1. Push to GitHub and open **Settings → Pages**.
+2. Under **Build and deployment**, select **GitHub Actions** (or run `npm run deploy` using `gh-pages`).
+3. Your static Vite build deploys directly to GitHub Pages.
+
+---
+
+## Credits & License
+
+- *Inspired by original SimCity Three.js concepts.*
+- Licensed under the [MIT License](LICENSE).
+
+## Author
+
+**Arnold Wilson Fernandes** ([@KuroiAkuma19](https://github.com/KuroiAkuma19))
